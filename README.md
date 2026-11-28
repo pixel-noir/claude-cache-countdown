@@ -2,7 +2,7 @@
 
 Shows how long the prompt cache stays warm, right above your prompt.
 
-![cache-countdown band above the prompt](docs/screenshot.png)
+![cache-countdown band above the prompt](docs/cache-band-live.png)
 
 ## Install
 
