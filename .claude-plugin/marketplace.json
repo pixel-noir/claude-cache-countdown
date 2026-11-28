@@ -1,0 +1,11 @@
+{
+  "name": "pixel-noir",
+  "owner": { "name": "pixel-noir" },
+  "plugins": [
+    {
+      "name": "cache-countdown",
+      "source": "./",
+      "description": "Colored bar above the prompt showing time until the session's prompt cache goes cold, with optional keep-warm."
+    }
+  ]
+}
