@@ -17,7 +17,7 @@ const BAR_CELLS = 20
 const cache = atom({ plugin: 'cache-countdown', key: 'cache' } as const, null as Cache | null)
 const now = atom({ plugin: 'cache-countdown', key: 'now' } as const, 0)
 const dismissed = atom({ plugin: 'cache-countdown', key: 'dismissed' } as const, false)
-const keepWarm = atom({ plugin: 'cache-countdown', key: 'keepWarm' } as const, true)
+const keepWarm = atom({ plugin: 'cache-countdown', key: 'keepWarm' } as const, false)
 
 // The one pending keep-warm request, and how many have gone out since the
 // person last sent a prompt.

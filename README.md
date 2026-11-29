@@ -34,7 +34,7 @@ Restart Claude Code or start a new session.
 | **Hide** | Hides the band. It returns on your next message. |
 | **Keep warm** / **Stop keeping warm** | Sends small pings before the cache expires. |
 
-> ⚠️ **Keep warm spends tokens.** Each ping reads your chat from cache (about 5 to 10% of the full price). Max 6 pings per idle period. It is on by default; click **Stop keeping warm** to turn it off.
+> ⚠️ **Keep warm spends tokens.** Each ping reads your chat from cache (about 5 to 10% of the full price). Max 6 pings per idle period. It is off by default; click **Keep warm** to turn it on.
 
 ## License
 
