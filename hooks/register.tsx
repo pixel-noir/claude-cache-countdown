@@ -45,6 +45,8 @@ export const barColor = (share: number): string =>
 // Desktop draws the bar as a thin rounded SVG pill; the terminal falls back to cells.
 const BAR_PX = 160
 const BAR_PX_H = 6
+// Clock icon, sized to the text line so it matches the countdown's height.
+const CLOCK_PX = 14
 // SVG cannot read theme tokens, so these are fixed hexes that read on light and dark.
 export const barHex = (share: number): string =>
   share > 0.5 ? '#16a34a' : share > 0.25 ? '#eab308' : share > 0.1 ? '#f97316' : '#dc2626'
@@ -162,7 +164,14 @@ export const register: Register = on => {
     return (
       <Box flexDirection="column" borderStyle="round" borderColor="subtle" paddingX={1}>
         <Box flexDirection="row" gap={1}>
-          <Text color={color}>◷</Text>
+          {Svg
+            ? <Svg
+                alt="Cache timer"
+                width={CLOCK_PX}
+                height={CLOCK_PX}
+                source={`<svg xmlns="http://www.w3.org/2000/svg" width="${CLOCK_PX}" height="${CLOCK_PX}" viewBox="0 0 24 24" fill="none" stroke="${barHex(share)}" stroke-width="2.5" stroke-linecap="round"><circle cx="12" cy="12" r="9.5"/><path d="M12 6.5V12l3.5 2"/></svg>`}
+              />
+            : <Text color={color}>◷</Text>}
           {warmNow ? <Text color={color}>Cache warm</Text> : null}
           {warmNow
             ? <Box width={6}><Text bold color={color}>{formatLeft(left)}</Text></Box>
