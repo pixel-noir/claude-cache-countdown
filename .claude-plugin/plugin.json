@@ -1,5 +1,5 @@
 {
   "name": "cache-countdown",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "Colored bar above the prompt showing time until the session's prompt cache goes cold, with optional keep-warm."
 }
